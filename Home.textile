@@ -4,6 +4,7 @@ h2. Websites done with cms2
 
 * "divio.ch":http://www.divio.ch
 * "saison.ch":http://www.saison.ch
+* "mobimotower.ch":http://www.mobimotower.ch
 
 Add your pages to this list.
 
