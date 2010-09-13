@@ -30,9 +30,15 @@
  - new: cmsplugin_text, cmsplugin_picture
  If you have 3th party plugins you need to change the tables.
 
+
  Every plugin has now a public table:
  Example: cmsplugin_text and cmsplugin_textpublic
  - run syncdb to create them.
 
+
  "publisher" is now needed in the installed apps:
  - Add "publisher" in the installed apps settings on the last place.
+
+
+urls.py supports now the admin url binding:
+replace (r'^admin/(.*)', admin.site.root), in your urls.py with: (r'^admin/', include(admin.site.urls)),
