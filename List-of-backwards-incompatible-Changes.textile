@@ -1,0 +1,17 @@
+2009-06-12 (b144cf0d5b8118ace4f10d230602a4f593694b37)
+
+The placeholders attribute in the plugins is not used anymore. It was replaced with a new setting:
+<pre>
+<code>
+CMS_PLACEHOLDER_CONF = {
+    'placeholder1': {
+        "plugins": ('plugin1', 'plugin2'),
+        "extra_context": {},
+        },
+    'placeholder2': {
+        "plugins": ('plugin1', 'plugin3'),
+        "extra_context": {},
+        },
+    }
+</code>
+</pre>
