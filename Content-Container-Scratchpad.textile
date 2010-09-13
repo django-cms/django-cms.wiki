@@ -16,6 +16,8 @@ Create a Plugins-Field that can be just dropped into any models you like. Plugin
 
 the admin branch of django-cms has something similar already build in... the branch is outdated tough
 
+Question: Would having so many GFK's be unacceptably inefficient in larger scales?
+
 h2. How would this work?
 
 It seems like the UI goal would be to have an object-tool on the CMS->ContentContainer object list for "Add Blog Entry". When saved, it would need to create additional ContentContainer objects for BlogDateIndex and BlogTagIndex, i.e. saving a BlogEntry for February 5, 2010 with tags foo and bar would need to create ContentContainer objects for @/blog/2010/@, @/blog/2010/02/@, @/blog/2010/02/05/@, @/blog/tags/foo/@, and @/blog/tags/bar/@. The object list would need to not render inappropriate tools for these line items like is_navigation or copy/paste or add child.
