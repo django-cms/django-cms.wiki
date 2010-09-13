@@ -16,7 +16,9 @@ Create a Plugins-Field that can be just dropped into any models you like. Plugin
 
 the admin branch of django-cms has something similar already build in... the branch is outdated tough
 
-Question: Would having so many GFK's be unacceptably inefficient in larger scales?
+Definite advantage: Do one thing and do it well. CMS does a hierarchy of published pages extremely well. A blog should focus on doing blog things well without worrying about how those things might impact CMS.
+
+Questions: Would having so many GFK's be unacceptably inefficient in larger scales? Is it possible/advisable to have so complex a widget for a PluginField that it would work in the admin across any model?
 
 h2. How would this work?
 
