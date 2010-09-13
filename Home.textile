@@ -6,6 +6,7 @@ h2. Websites done with cms2
 * "saison.ch":http://www.saison.ch
 * "mobimotower.ch":http://www.mobimotower.ch
 * "viherio.fi":http://www.viherio.fi
+* "troyca.com":http://www.troyca.com/
 
 Add your pages to this list.
 
