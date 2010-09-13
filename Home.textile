@@ -11,4 +11,4 @@ Add your pages to this list.
 
 h2. Plugins
 
-h2. 3th Party Apps that are cms enabled
+h2. 3rd Party Apps that are cms enabled
