@@ -10,6 +10,12 @@ h2. One approach
 
 Create a concrete model called ContentContainer. Make the present Page class and BlogEntry class subclasses of the ContentContainer. Make CMSPlugin have a ForeignKey to ContentContainer instead of Page. There would also likely need to be automatically generated content containers like BlogDateIndex for listing all of the BlogEntry objects with a given date range and BlogTagIndex for listing all of the BlogEntry objects with a given tag.
 
+h2. An other approach
+
+Create a Plugins-Field that can be just dropped into any models you like. Plugins would need to have generic foreign key. And maybe they need theire own admin class.
+
+the admin branch of django-cms has something similar already build in... the branch is outdated tough
+
 h2. How would this work?
 
 It seems like the UI goal would be to have an object-tool on the CMS->ContentContainer object list for "Add Blog Entry". When saved, it would need to create additional ContentContainer objects for BlogDateIndex and BlogTagIndex, i.e. saving a BlogEntry for February 5, 2010 with tags foo and bar would need to create ContentContainer objects for @/blog/2010/@, @/blog/2010/02/@, @/blog/2010/02/05/@, @/blog/tags/foo/@, and @/blog/tags/bar/@. The object list would need to not render inappropriate tools for these line items like is_navigation or copy/paste or add child.
