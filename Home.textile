@@ -10,6 +10,7 @@ h2. Websites done with cms2
 * "scz-learning.com":http://scz-learning.com
 * "openit.com.bo":http://openit.com.bo
 * "kid-safe.co.uk":http://www.kid-safe.co.uk/
+* "kieser-training.com":http://www.kieser-training.com/
 
 Add your pages to this list.
 
