@@ -10,11 +10,11 @@ h2. One approach
 
 Create a concrete model called ContentContainer. Make the present Page class and BlogEntry class subclasses of the ContentContainer. Make CMSPlugin have a ForeignKey to ContentContainer instead of Page. There would also likely need to be automatically generated content containers like BlogDateIndex for listing all of the BlogEntry objects with a given date range and BlogTagIndex for listing all of the BlogEntry objects with a given tag.
 
-h2. An other approach
+h2. Another approach
 
-Create a Plugins-Field that can be just dropped into any models you like. Plugins would need to have generic foreign key. And maybe they need theire own admin class.
+Create a Plugins-Field that can be just dropped into any models you like. Plugins would need to have generic foreign key and maybe their own admin class.
 
-the admin branch of django-cms has something similar already build in... the branch is outdated tough
+The admin branch of django-cms has something similar already built in but the branch is outdated.
 
 Definite advantage: Do one thing and do it well. CMS does a hierarchy of published pages extremely well. A blog should focus on doing blog things well without worrying about how those things might impact CMS.
 
