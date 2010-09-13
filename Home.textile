@@ -2,8 +2,8 @@ Welcome to the django-cms-2.0 wiki!
 
 h2. Websites done with cms2
 
-divio.ch:"http://www.divio.ch"
-saison.ch:"http://www.saison.ch"
+* "divio.ch":http://www.divio.ch
+* "saison.ch":http://www.saison.ch
 
 Add your pages to this list.
 
