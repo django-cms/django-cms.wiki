@@ -2,8 +2,7 @@
 
   The placeholders attribute in the plugins is not used anymore. It was replaced with a new setting:
   <pre>
-  <code>
-CMS_PLACEHOLDER_CONF = {
+  <code>CMS_PLACEHOLDER_CONF = {
     'placeholder1': {
         "plugins": ('plugin1', 'plugin2'),
         "extra_context": {},
@@ -12,6 +11,4 @@ CMS_PLACEHOLDER_CONF = {
         "plugins": ('plugin1', 'plugin3'),
         "extra_context": {},
         },
-    }
-  </code>
-  </pre>
+    } </code></pre>
