@@ -17,3 +17,7 @@ It seems like the UI goal would be to have an object-tool on the CMS->ContentCon
 h2. There be dragons?
 
 Is anybody else uncomfortable about how much this is starting to sound like Plone?
+
+h2. Possible existing code starting points
+
+http://blog.montylounge.com/2010/02/10/eleven-django-blog-engines-you-should-know/
