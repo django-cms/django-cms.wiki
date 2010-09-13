@@ -12,3 +12,27 @@
         "extra_context": {},
         },
     } </code></pre>
+
+* 2009-07-06 (bd08f2a2b2b9692754e14e5300c586b087ad5de7)
+
+ Publisher branch was merged into trunk:
+
+ middleware class names have changed:
+ <pre>
+ <code>
+ 'cms.middleware.user.CurrentUserMiddleware',
+ 'cms.middleware.page.CurrentPageMiddleware',
+ 'cms.middleware.multilingual.MultilingualURLMiddleware',
+  </code></pre>
+
+ Plugin table names have changed:
+ - old: text_text, picture_picture
+ - new: cmsplugin_text, cmsplugin_picture
+ If you have 3th party plugins you need to change the tables.
+
+ Every plugin has now a public table:
+ Example: cmsplugin_text and cmsplugin_textpublic
+ - run syncdb to create them.
+
+ "publisher" is now needed in the installed apps:
+ - Add "publisher" in the installed apps settings on the last place.
