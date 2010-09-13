@@ -15,3 +15,7 @@ Create a concrete model called ContentContainer. Make the present Page class and
 h2. Model Proxying
 
 Create a concrete model called ContentContainer. Make Page and BlogEntry "proxy":http://docs.djangoproject.com/en/dev/topics/db/models/#id5 classes to hide fields, change the admin setup, and automatically create the hierarchies.
+
+h2. How would this work?
+
+It seems like the UI goal would be to have an object-tool on the CMS->ContentContainer object list for "Add Blog Entry". When saved, it would need to create additional ContentContainer objects for BlogDateIndex and BlogTagIndex, i.e. saving a BlogEntry for February 5, 2010 with tags foo and bar would need to create ContentContainer objects for @/blog/2010/@, @/blog/2010/02/@, @/blog/2010/02/05/@, @/blog/tags/foo/@, and @/blog/tags/bar/@. The object list would need to not render inappropriate tools for these line items like is_navigation or copy/paste or add child.
