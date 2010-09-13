@@ -1,4 +1,4 @@
-.h1 Testing
+h1. Testing
 
 You can run the django-cms testsuite by running @./runtests.sh@ from the root folder of the repository.
 
@@ -6,7 +6,7 @@ Our continuous integration server is (currently) hosted at http://hudson.ojii.ch
 
 You can stay up to date with the current build status at http://twitter.com/djangocmsstatus
 
-.h1 Documentation
+h1. Documentation
 
 Please note that the documentation at http://www.django-cms.org/en/documentation/ is always of the current stable release (at time of writing, 2.0.2).
 
