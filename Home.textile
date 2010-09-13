@@ -7,7 +7,7 @@ h2. Websites done with cms2
 * "mobimotower.ch":http://www.mobimotower.ch
 * "viherio.fi":http://www.viherio.fi
 * "troyca.com":http://www.troyca.com/
-* "scz-learning.com": http://scz-learning.com
+* "scz-learning.com":http://scz-learning.com
 * "openit.com.bo":http://openit.com.bo
 
 Add your pages to this list.
