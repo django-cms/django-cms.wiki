@@ -1,1 +1,32 @@
-write here a tutorial
+*Note, this is NOT EVEN CLOSE TO COMPLETE*
+
+h2. Installation:
+
+"Be sure to read this page on installation.":http://www.django-cms.org/en/documentation/2.0/installation/
+
+h2. Database Setup:
+
+You'll have to create your database beforehand using whichever tools you are most comfortable with, django is compatible with postgresql, mysql, sqlite3 or oracle.  Base your choice on availability of skill set.
+
+You need to create a 'user' for the database connection with permissions restricted to this particular database.
+
+h2. Database Config:
+
+Edit the settings.py file to point django at the database.  (You can also look a the django tutorial for how to do this as well)
+
+pre. DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql_psycopg2', # Add 'postgresql_psycopg2', 'postgresql', 'mysql', 'sqlite3' or 'oracle'.
+        'NAME': 'website',                      # Or path to database file if using sqlite3.
+        'USER': 'webuser',                      # Not used with sqlite3.
+        'PASSWORD': 'secret password',                 # Not used with sqlite3.
+        'HOST': '',                      # Set to empty string for localhost. Not used with sqlite3.
+        'PORT': '',                      # Set to empty string for default. Not used with sqlite3.
+    }
+}
+
+h2. ???:
+
+h2. Serving the Site:
+
+When setting up your CMS, you have to pay attention to Cross Site Scripting Issues.  Since the admin site uses javascript and AJAX coding, you have to serve your admin media (javascript in particular) from the same domain as the application.
