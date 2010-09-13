@@ -1,0 +1,17 @@
+It was discussed on the list that it would make a lovely companion to django-cms to be able to support blogging as part of this framework. "Thread":http://groups.google.com/group/django-cms/browse_thread/thread/b554686e2ccfa9db/f5321db64fb06a4
+
+There was a discussion on #django-cms among "j00bar":http://github.com/j00bar "yml":http://github.com/yml and "fink":http://github.com/tehfink
+
+Goals:
+* The CMSPlugin interface can be used for content widgets for both pages and blog entries.
+* Blog entries are organized automatically into a date hierarchy while pages remain in the manual logical hierarchy in place currently
+
+Possibilities:
+
+h2. Model Inheritance
+
+Create a concrete model called ContentContainer. Make the present Page class and BlogEntry class subclasses of the ContentContainer. Make CMSPlugin have a ForeignKey to ContentContainer instead of Page.
+
+h2. Model Proxying
+
+Create a concrete model called ContentContainer. Make Page and BlogEntry "proxy":http://docs.djangoproject.com/en/dev/topics/db/models/#id5 classes to hide fields, change the admin setup, and automatically create the hierarchies.
