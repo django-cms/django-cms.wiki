@@ -9,6 +9,7 @@ h2. Websites done with cms2
 * "troyca.com":http://www.troyca.com/
 * "scz-learning.com":http://scz-learning.com
 * "openit.com.bo":http://openit.com.bo
+* "kid-safe.co.uk":http://www.kid-safe.co.uk/
 
 Add your pages to this list.
 
