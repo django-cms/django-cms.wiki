@@ -16,7 +16,7 @@ create a directory "helloworld" and its sub-structure:
 
 in our base "helloworld" folder we need two files:
 
-#  \_\_init\_\_.py   (just a empty file)
+#  @__init__.py@   (just a empty file)
 # cms_plugins.py 
 
 <pre>from cms.plugin_base import CMSPluginBase
