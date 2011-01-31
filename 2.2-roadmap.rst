@@ -56,11 +56,8 @@ Example Feature (delete after the first real one is added
 :Status:
     Pending
 
-:Proposed by:
+:Mentors:
     A Pony
-
-:Implementation by:
-    A flying pony
 
 :Branch:
     Link to the branch (if any)
