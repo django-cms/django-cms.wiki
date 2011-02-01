@@ -115,3 +115,17 @@ Remove django-dbgettext support
     Jonas (ojii)
 :Branch:
     Not available
+
+Multi-device-support
+====================
+
+:Description: 
+    Support for multiple devices. The clear specification is still being discussed about.
+:Discussion:
+    https://groups.google.com/forum/#!topic/django-cms-developers/KTueGL9GJgw
+:Status:
+    Pending
+:Mentors:
+    Jonas (ojii)
+:Branch:
+    Not available
