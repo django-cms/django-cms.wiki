@@ -94,12 +94,11 @@ Use django-mptt as a proper dependency
 :Discussion:
     https://groups.google.com/forum/#!topic/django-cms-developers/FzuXkOgW1ek
 :Status:
-    **Accepted**
+    **Merged**
 :Mentors:
     Jonas (ojii), jalaziz
 :Branch:
-    https://github.com/ojii/django-cms/tree/jalaziz-mptt-fixes
-    https://github.com/jalaziz/django-cms/tree/mptt-fixes
+    Merged
 
 Remove django-dbgettext support
 ===============================
