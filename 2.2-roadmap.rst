@@ -96,8 +96,7 @@ Use django-mptt as a proper dependency
 :Status:
     **Accepted**
 :Mentors:
-    Jonas (ojii)
-    jalaziz
+    Jonas (ojii), jalaziz
 :Branch:
     https://github.com/ojii/django-cms/tree/jalaziz-mptt-fixes
     https://github.com/jalaziz/django-cms/tree/mptt-fixes
