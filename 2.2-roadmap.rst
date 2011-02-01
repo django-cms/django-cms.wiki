@@ -128,3 +128,17 @@ Multi-device-support
     Jonas (ojii)
 :Branch:
     Not available
+
+Deprecate PlaceholderMediaMiddleware/plugins_media in favor of django-sekizai
+=============================================================================
+
+:Description: 
+    I propose deprecating the hacky and buggy PlaceholderMediaMiddleware (and plugins_media) template tag in 2.2 in favor of django-sekizai and removing it in 2.3. In 2.2, all core plugins should be changed to use django-sekizai (using 'js' and 'css' sekizai namespaces as convention), the plugins should internally all fall back to populate the 'cmsplugins-media' sekizai namespace using the existing python APIs to add media, plugins_media should then be a de-facto alias for 'render_block "cmsplugins-media"'.
+:Discussion:
+    https://groups.google.com/forum/#!topic/django-cms-developers/OiplObxBGa4
+:Status:
+    Pending
+:Mentors:
+    Jonas (ojii)
+:Branch:
+    Not available
