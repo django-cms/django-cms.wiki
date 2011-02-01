@@ -155,3 +155,23 @@ Include page level in page unicode method
     Andrew Schoen
 :Branch:
     Not available
+
+Make tests run using virtualenv
+===============================
+
+:Description: 
+    When using buildout ad running tests against both django trunk and the current stable when developing buildout has to rebuild the env each time you switch inbetween.
+
+    Using virtualenv this is easily solved by having two virtual environments to swap invetween.
+
+    So I propose adding a runtests_virtualenv.sh or moving the test running to use virtualenv alltogether.
+
+    Alternatively make buildout build two environments aswell.
+:Discussion:
+    https://groups.google.com/forum/#!topic/django-cms-developers/UDy3wVpvEeg
+:Status:
+    Pending
+:Mentors:
+    Øyvind Saktvik
+:Branch:
+    Not available
