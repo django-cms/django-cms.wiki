@@ -101,3 +101,17 @@ Use django-mptt as a proper dependency
 :Branch:
     https://github.com/ojii/django-cms/tree/jalaziz-mptt-fixes
     https://github.com/jalaziz/django-cms/tree/mptt-fixes
+
+Remove django-dbgettext support
+===============================
+
+:Description: 
+    Remove support for django-dbgettext for page slugs and other translatable fields, including plugins.
+:Discussion:
+    https://groups.google.com/forum/#!topic/django-cms-developers/teWlNy3_Bto
+:Status:
+    **Accepted**
+:Mentors:
+    Jonas (ojii)
+:Branch:
+    Not available
