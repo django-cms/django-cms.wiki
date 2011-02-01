@@ -112,7 +112,7 @@ Remove django-dbgettext support
 :Mentors:
     Jonas (ojii)
 :Branch:
-    Not available
+    https://github.com/ojii/django-cms/tree/feature/dbgettext-removal
 
 Multi-device-support
 ====================
@@ -143,7 +143,7 @@ Deprecate PlaceholderMediaMiddleware/plugins_media in favor of django-sekizai
     Not available
 
 Include page level in page unicode method 
-====================
+=========================================
 
 :Description: 
     I'd like to propose that we add back in the page level to the page unicode method.  This is incredibly helpful when using the link plug-in and selecting a page.  I have a site with over 500+ pages and without some indication of the level it would be impossible to pick a page.
