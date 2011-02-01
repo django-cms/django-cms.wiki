@@ -61,55 +61,6 @@ Backend improvements
 Multi Host capabilites
 ======================
 
-######################
-django CMS 2.2 roadmap
-######################
-
-********
-Timeline
-********
-
-With 2.2 we target a 3 month release cycle. In order to keep that tight schedule
-we define a date for feature definition freeze and for when we close the merge
-window.
-
-The *feature definition freeze* will happen on **February 28th, 12pm (noon)
-Swiss time**.
-
-The *merge window* will close on **March 31st, 12pm (noon) Swiss time**.
-
-Feature definition freeze
-=========================
-
-The feature definition freeze is the date when we will stop accepting new 
-feature proposals and definitions for 2.2. Any feature proposed (or implemented)
-after this date which has not been accepted by the community and the core
-developer team will *not* be merged into 2.2.
-
-Merge window
-============
-
-The merge window is the time period in which we will merge features into the
-main repository. For features to be merged, they have to be in a fairly mature
-state, well unit tested and documented. Once the merge window closes, no new
-features will be merged into the main repository. This of course also applies to
-features accepted for 2.2. Features which were accepted but are in an
-unsatisfying state when the merge window closes will be bumped to the next
-version.
-
-
-************
-Feature list
-************
-
-Features proposals should be sent to the
-`django-cms-developers <https://groups.google.com/forum/#!forum/django-cms-developers>`_
-mailing list and be discussed there. A core developer will then add it to this
-list.
-
-Backend improvements
-====================
-
 :Description: 
     Adding support for https://github.com/jaddison/django-multihost to the CMS.
 :Discussion:
@@ -118,5 +69,19 @@ Backend improvements
     Pending
 :Mentors:
     Aziz Bookwala
+:Branch:
+    Not available yet
+
+Option to exclude pages from URL generation
+===========================================
+
+:Description: 
+    There should be an option to exclude pages from URL generations. So a page 'world' under the page 'hello' which is flagged to be excluded would have the URL '/world/', not '/hello/world/'.
+:Discussion:
+    https://groups.google.com/forum/#!topic/django-cms-developers/xEmx0AsRdzo
+:Status:
+    Pending
+:Mentors:
+    Ulrich Petri
 :Branch:
     Not available yet
