@@ -44,20 +44,20 @@ Features proposals should be sent to the
 mailing list and be discussed there. A core developer will then add it to this
 list.
 
-Example Feature (delete after the first real one is added
-=========================================================
+Backend improvements
+====================
 
 :Description: 
-    Lorem ipsum dolor sit amet
+    Improve backend administration interface for CMS Pages. See http://mixedcase.nl/articles/2011/01/29/django-cms-backend-usability/
 
 :Discussion:
-    Link to mailinglist thread.
+    https://groups.google.com/forum/#!topic/django-cms-developers/aqRo88yiUtY
 
 :Status:
     Pending
 
 :Mentors:
-    A Pony
+    Kevin Renskers (mixedCase)
 
 :Branch:
-    Link to the branch (if any)
+    Not available yet
