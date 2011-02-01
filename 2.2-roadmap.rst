@@ -85,3 +85,19 @@ Option to exclude pages from URL generation
     Ulrich Petri
 :Branch:
     Not available yet
+
+Use django-mptt as a proper dependency
+======================================
+
+:Description: 
+    django-mptt should become a proper dependency for the CMS instead of being shipped with it.
+:Discussion:
+    https://groups.google.com/forum/#!topic/django-cms-developers/FzuXkOgW1ek
+:Status:
+    **Accepted**
+:Mentors:
+    Jonas (ojii)
+    jalaziz
+:Branch:
+    https://github.com/ojii/django-cms/tree/jalaziz-mptt-fixes
+    https://github.com/jalaziz/django-cms/tree/mptt-fixes
