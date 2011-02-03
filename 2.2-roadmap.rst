@@ -239,8 +239,7 @@ Move cms/media to cms/static to support django.contrib.staticfiles.
 ===================================================================
 
 :Description: 
-    Replacing django-appmedia with django.contrib.staticfiles to make it
-even easier to get django-cms up and running.
+    Replacing django-appmedia with django.contrib.staticfiles to make it even easier to get django-cms up and running.
 :Discussion:
     http://groups.google.com/group/django-cms-developers/browse_thread/thread/e6a0a4a3d026fb54
 :Status:
