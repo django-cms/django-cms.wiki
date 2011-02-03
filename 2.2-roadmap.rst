@@ -167,14 +167,17 @@ Make tests run using virtualenv
     So I propose adding a runtests_virtualenv.sh or moving the test running to use virtualenv alltogether.
 
     Alternatively make buildout build two environments aswell.
+
+    Tests now runs using tox: http://codespeak.net/tox/index.html
+
 :Discussion:
     https://groups.google.com/forum/#!topic/django-cms-developers/UDy3wVpvEeg
 :Status:
-    Pending
+    **Merged**
 :Mentors:
     Øyvind Saktvik
 :Branch:
-    Not available
+    Merged
 
 ######################
 django CMS 2.2 roadmap
