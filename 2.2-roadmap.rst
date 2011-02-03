@@ -179,20 +179,6 @@ Make tests run using virtualenv
 :Branch:
     Merged
 
-Option to exclude pages from URL generation
-===========================================
-
-:Description: 
-    There should be an option to exclude pages from URL generations. So a page 'world' under the page 'hello' which is flagged to be excluded would have the URL '/world/', not '/hello/world/'.
-:Discussion:
-    https://groups.google.com/forum/#!topic/django-cms-developers/xEmx0AsRdzo
-:Status:
-    Pending
-:Mentors:
-    Ulrich Petri
-:Branch:
-    Not available yet
-
 Use django-mptt as a proper dependency
 ======================================
 
