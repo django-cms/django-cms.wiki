@@ -207,5 +207,58 @@ Move cms/media to cms/static to support django.contrib.staticfiles.
 :Branch:
     Not available
 
+Link plugins in RTE should display as text
+==========================================
 
+:Description: 
+    Link plugins in rich text editors should display as text, not an image. Ideally any plugin type should be able to decide how it wants to be rendered inside an RTE.
+:Discussion:
+    https://groups.google.com/forum/?hl=en&pli=1#!topic/django-cms-developers/6N4fa-w205I
+:Status:
+    Pending
+:Mentors:
+    Nobody
+:Branch:
+    Not available
 
+Add Haystack support
+====================
+
+:Description: 
+    Support haystack search out of the box.
+:Discussion:
+    https://groups.google.com/forum/?hl=en&pli=1#!topic/django-cms-developers/zuupV-JjCEE
+:Status:
+    Pending
+:Mentors:
+    Nobody
+:Branch:
+    Not available
+
+One click save (backend)
+========================
+
+:Description: 
+    Saving a page in the backend should also save all plugins currently unsaved.
+:Discussion:
+    https://groups.google.com/forum/?hl=en&pli=1#!topic/django-cms-developers/ikTMxYaG8yE
+:Status:
+    Pending
+:Mentors:
+    Nobody
+:Branch:
+    Not available
+
+Support alternative targets in link plugin
+==========================================
+
+:Description: 
+    The link plugin should support alternative targets (eg: _blank).
+:Discussion:
+    https://groups.google.com/forum/?hl=en&pli=1#!topic/django-cms-developers/E5afScGu3qM
+:Status:
+    Pending
+:Mentors:
+    Nobody
+:Branch:
+    Not available
