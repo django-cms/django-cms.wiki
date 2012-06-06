@@ -50,6 +50,7 @@ Tips
 
 * there is a special buildout configuration that will install all supported versions of Django in the buildout environment at once. This makes testing against different versions much easier. To setup: ``cd tests; bin/buildout -c django-all.cfg``. To run: ``./bin/django14`` or ``./bin/django13``.
 
+* jenkins ci: http://ci.django-cms.org/job/django-cms/
 
 
 
