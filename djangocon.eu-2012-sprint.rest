@@ -28,7 +28,7 @@ Workflow
 1. Claim
 --------
 
-Have a look at the open issues and find one you feel comfortable solving. Then contact one of the core devs to claim it. We'll then tag the issue as ``claimed`` by you.
+Have a look at the open issues and find one you feel comfortable solving. Then contact one of the core devs to claim it. We'll then tag the issue as ``claimed`` and add ``[claimed by @username]`` to the description.
 
 2. Code
 -------
