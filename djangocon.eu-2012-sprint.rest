@@ -44,14 +44,15 @@ Make a pull request to the `develop` branch on divio/django-cms. A core dev will
 Tips
 ====
 
-* **Important**: We're working on django-``1.4`` support. But don't forget that we have to maintain backwards compatibility to django-``1.2`` and ``1.3``. Supported python versions are ``2.5``, ``2.6`` and ``2.7``
+* **Important**: We're working on django-``1.4`` support. But don't forget that we have to maintain backwards compatibility to django-``1.2.5+`` and ``1.3+``. Supported python versions are ``2.5``, ``2.6`` and ``2.7``
+
+* `Contributing to django-cms <http://docs.django-cms.org/en/latest/contribution.html>`_ from the django-cms docs
 
 * Always make feature branches (the ``git flow`` extension is awesome). If you'd use your develop branch for feature development, you'd be screwed if the pull request is not accepted. Also it makes it hard to work on multiple features without cluttering pull requests with unrelated commits.
 
 * there is a special buildout configuration that will install all supported versions of Django in the buildout environment at once. It eliminates constant re-runs of buildout and makes testing against different versions much easier. To setup: ``cd tests; bin/buildout -c django-all.cfg``. To run: ``./bin/django14 test cms``, ``./bin/django13 test cms``, ``./bin/django12 test cms``, ``./bin/djangotrunk test cms``.
 
 * jenkins ci: http://ci.django-cms.org/job/django-cms/
-
 
 
 
