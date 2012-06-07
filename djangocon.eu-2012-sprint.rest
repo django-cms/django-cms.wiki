@@ -50,10 +50,9 @@ Tips
 
 * Always make feature branches (the ``git flow`` extension is awesome). If you'd use your develop branch for feature development, you'd be screwed if the pull request is not accepted. Also it makes it hard to work on multiple features without cluttering pull requests with unrelated commits.
 
-* there is a special buildout configuration that will install all supported versions of Django in the buildout environment at once. It eliminates constant re-runs of buildout and makes testing against different versions much easier. To setup: ``cd tests; bin/buildout -c django-all.cfg``. To run: ``./bin/django14 test cms``, ``./bin/django13 test cms``, ``./bin/django12 test cms``, ``./bin/djangotrunk test cms``.
+* you can run the testsuite with ``./runtests.sh``. To run them for a specific version: ``./runtests.sh -d 14``, ``./runtests.sh -d 13`` or ``./runtests.sh -d 14``.
 
 * jenkins ci: http://ci.django-cms.org/job/django-cms/
-
 
 
 
