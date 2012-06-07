@@ -5,7 +5,7 @@ Where:
   `Cigarettenfabrik Zürich <http://2012.djangocon.eu/venue/sprint-venue/>`_ and IRC (#django-cms on freenode)
 
 Core devs and organizers:
-  Jonas (`@ojii <https://github.com/ojii>`_), Stefan (`@stefanfoulis <https://github.com/stefanfoulis>`_), Beni (`@piquadrat <https://github.com/piquadrat>`_)
+  Jonas (`@ojii <https://github.com/ojii>`_), Stefan (`@stefanfoulis <https://github.com/stefanfoulis>`_), Beni (`@piquadrat <https://github.com/piquadrat>`_), Chris (`@Tribaal <https://github.com/chrisglass>`_)
 
 Sprint Focus
 ============
@@ -53,7 +53,6 @@ Tips
 * you can run the testsuite with ``./runtests.sh``. To run them for a specific version: ``./runtests.sh -d 14``, ``./runtests.sh -d 13`` or ``./runtests.sh -d 14``.
 
 * jenkins ci: http://ci.django-cms.org/job/django-cms/
-
 
 
 
