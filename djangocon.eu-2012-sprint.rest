@@ -38,7 +38,7 @@ Make a feature branch and start coding. Don't forget tests ;-)
 3. Pull Request
 ---------------
 
-Make a pull request to the `develop` branch on divio/django-cms. A core dev will review your pull-request, give you feedback and eventually merge it.
+Make a pull request to the `develop-2.2.1` branch on divio/django-cms. A core dev will review your pull-request, give you feedback and eventually merge it.
 
 
 Tips
