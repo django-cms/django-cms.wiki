@@ -7,6 +7,16 @@ Where:
 Core devs and organizers:
   Jonas (`@ojii <https://github.com/ojii>`_), Stefan (`@stefanfoulis <https://github.com/stefanfoulis>`_), Beni (`@piquadrat <https://github.com/piquadrat>`_), Chris (`@Tribaal <https://github.com/chrisglass>`_)
 
+Day 2 Focus
+===========
+
+morning:
+  fix the open `2.2.1 Must <https://github.com/divio/django-cms/issues?milestone=14&state=open>`_ issues.
+
+afternoon:
+  intensive frontend testing / test integration in existing projects
+
+
 Sprint Focus
 ============
 
@@ -53,7 +63,6 @@ Tips
 * you can run the testsuite with ``./runtests.sh``. To run them for a specific version: ``./runtests.sh -d 14``, ``./runtests.sh -d 13`` or ``./runtests.sh -d 14``.
 
 * jenkins ci: http://ci.django-cms.org/job/django-cms/
-
 
 
 
