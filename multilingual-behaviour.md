@@ -12,14 +12,27 @@ Once it has identified a user's language, it will try to accommodate it using th
 
 If [**CMS_LANGUAGE_FALLBACK**] (http://docs.django-cms.org/en/latest/getting_started/configuration.html#cms-language-fallback) is True, and if the user's preferred language is not available for that content, it will use the fallbacks specified for the language in [**CMS_LANGUAGE_CONF**] (http://docs.django-cms.org/en/latest/getting_started/configuration.html#cms-language-conf).
 
+## What django CMS shows in your menus
+
+If [**CMS_HIDE_UNTRANSLATED**] (http://docs.django-cms.org/en/latest/getting_started/configuration.html#cms-hide-untranslated) is True (the default) then pages that aren't translated into the desired language will not appear in the menu.
+
 ## What happens
 
-1. your browser wants Italian content
-1. the CMS is set up to provide content in English and Italian
+1. you fire up your browser
+    * your browser wants Italian content
+    * the CMS is set up to provide content in English and Italian
+    * CMS_HIDE_UNTRANSLATED is False
 1. you visit / on the site (and Italian content is available)
     * the content is served in Italian
     * all link URLs (menus etc) will be prepended with /it
     * the page is served at / (i.e. no redirection has taken place)
-1. now you visit one of those links /it/whatever
+1. now you select one of those links */it/whatever* that is available in Italian 
     * the page is served at /it/whatever
+    * Italian content is served
+1. now you select a link to a page not available in Italian
+    * the link is still /it/some/other/page
+    * you get the English version because Italian's not available
+    * the page path is /en/some/other/page (i.e. it has redirected)
+    * all links on /en/some/other/page are prepended with /en - even if they are available in Italian **bad**
+    * if you now visit /, you'll get content in English - even though you want Italian **bad**
 
