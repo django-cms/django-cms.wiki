@@ -33,6 +33,6 @@ If [**CMS_HIDE_UNTRANSLATED**] (http://docs.django-cms.org/en/latest/getting_sta
     * the link is still /it/some/other/page
     * you get the English version because Italian's not available
     * the page path is /en/some/other/page (i.e. it has redirected)
-    * all links on /en/some/other/page are prepended with /en - even if they are available in Italian **bad**
-    * if you now visit /, you'll get content in English - even though you want Italian **bad**
+    * all links on /en/some/other/page are prepended with /en - even if they are available in Italian **(bad)**
+    * if you now visit /, you'll get content in English - even though you want Italian **(bad)**
 
