@@ -18,10 +18,9 @@ If [**CMS_HIDE_UNTRANSLATED**] (http://docs.django-cms.org/en/latest/getting_sta
 
 ## What happens
 
-1. you fire up your browser
-    * your browser wants Italian content
-    * the CMS is set up to provide content in English and Italian
-    * CMS_HIDE_UNTRANSLATED is False
+* your browser wants Italian content
+* the CMS is set up to provide content in English and Italian
+* CMS_HIDE_UNTRANSLATED is False
 1. you visit / on the site (and Italian content is available)
     * the content is served in Italian
     * all link URLs (menus etc) will be prepended with /it
