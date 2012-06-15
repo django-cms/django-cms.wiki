@@ -36,3 +36,16 @@ If [**CMS_HIDE_UNTRANSLATED**] (http://docs.django-cms.org/en/latest/getting_sta
     * all links on /en/some/other/page are prepended with /en - even if they are available in Italian **(bad)**
     * if you now visit / or any other page without a language prefix, you'll get content in English - even though your browser wants Italian **(bad)**
 
+### Notes on the above
+This goes wrong when you visit any page at /en. 
+
+As soon as you do that, the system sets a *django_language* cookie (which will expire when the browser is quit) with content "en". From now on, the system thinks that you want English content.
+
+Note that this could happen:
+
+* because you chose English in the language selector (good)
+* because you arrived at a /en page from a search engine (bad)
+* because the page you wanted in Italian redirected you to an English one without warning or choice (very bad)
+
+The equivalent of this would be that you glanced at the headlines in English of a newspaper on the tram over someone's shoulder (because there were no Italian newspapers around) and from then on everyone spoke to you in English, even though you had a badge on your jacket saying "preferred language: Italian".
+
