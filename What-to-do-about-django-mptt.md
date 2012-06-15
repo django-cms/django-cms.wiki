@@ -1,0 +1,1 @@
+How to resolve the django-mptt issue
