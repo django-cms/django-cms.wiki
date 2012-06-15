@@ -39,13 +39,23 @@ If [**CMS_HIDE_UNTRANSLATED**] (http://docs.django-cms.org/en/latest/getting_sta
 ### Notes on the above
 This goes wrong when you visit any page at /en. 
 
-As soon as you do that, the system sets a *django_language* cookie (which will expire when the browser is quit) with content "en". From now on, the system thinks that you want English content.
+As soon as you do that, the system sets a **_django_language_** cookie (which will expire when the browser is quit) with content "en". From now on, the system thinks that you want English content.
 
 Note that this could happen:
 
-* because you chose English in the language selector (good)
-* because you arrived at a /en page from a search engine (bad)
-* because the page you wanted in Italian redirected you to an English one without warning or choice (very bad)
+* because you chose English in the language selector (**good**)
+* because you arrived at a /en page from a search engine (**bad**)
+* because the page you wanted in Italian redirected you to an English one without warning or choice (**very bad**)
 
 The equivalent of this would be that you glanced at the headlines in English of a newspaper on the tram over someone's shoulder (because there were no Italian newspapers around) and from then on everyone spoke to you in English, even though you had a badge on your jacket saying "preferred language: Italian".
 
+### What should happen
+* Your language cookie should only ever get set or changed if:
+    * you chose a language in the language selector
+    * your browser has asked for a language (but this can't override your choice above)
+* if your cookie says "it":
+    * the content should be served in Italian wherever available    
+    * links on a page should be to /it content where available, and fallback where not
+    * when visiting a page only available in English
+         * content will have to be in English
+         * links should be to Italian content where possible
