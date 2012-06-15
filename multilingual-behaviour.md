@@ -18,7 +18,7 @@ If [**CMS_HIDE_UNTRANSLATED**] (http://docs.django-cms.org/en/latest/getting_sta
 
 ## What happens
 
-1. the stage is set:
+1. the situation:
     * your browser wants Italian content
     * the CMS is set up to provide content in English and Italian
     * CMS_HIDE_UNTRANSLATED is False
