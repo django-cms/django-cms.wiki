@@ -1,4 +1,4 @@
-[Discussion](https://groups.google.com/forum/#!topic/django-cms-developers/Cy7f7W9ARiY)
+[Discussion on the django CMS developers email list](https://groups.google.com/forum/#!topic/django-cms-developers/Cy7f7W9ARiY)
 
 # django CMS 3.1
 
