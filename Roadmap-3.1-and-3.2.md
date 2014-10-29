@@ -24,7 +24,11 @@
 * [ ] implement frontend tests
 * [ ] discuss better placeholder editing experience
  
-# django CMS 3.2 (new, more ambitious work
+# django CMS 3.2
+
+## Key principles and aims
+
+* to move on from the platform defined by 3.1 with more ambitious development
 
 ## Milestones
 
