@@ -1,0 +1,32 @@
+[Discussion](https://groups.google.com/forum/#!topic/django-cms-developers/Cy7f7W9ARiY)
+
+# django CMS 3.1
+
+## Key principles and aims
+
+* consolidate progress made in 3.0
+* establish a safe, solid base for future more ambitious work
+* maintain maximum backwards compatibility for third-party applications
+* re-engage 2.x users who feel alienated, improve upgrade path from 2.x
+* identify and tidy loose ends
+* identify and soften pain points
+
+## Milestones
+
+* [ ] create new user-facing (not developer-facing) documentation - where, how, format, scope?
+* [ ] overhaul developer documentation - four sections and distinct styles:
+    * introduction/tutorial (example: add and configure a menu in your CMS template)
+    * how-to guides (example: create a custom menu modifier)
+    * topics (example: explanation of the menu system's concepts, internals and endpoints)
+    * technical reference (example: the menu system templatetags and APIs)
+* [ ] implement treebeard in place of Django MPTT
+* [ ] identify API issues/implement improvements
+* [ ] implement frontend tests
+* [ ] discuss better placeholder editing experience
+ 
+# django CMS 3.2 (new, more ambitious work
+
+## Milestones
+
+* [ ] create a new menu system [Discussion](https://groups.google.com/d/msg/django-cms-developers/4DysrNgkBL4/T21ZDMzDhsMJ)
+* [ ] abandon the old django CMS plugin table naming
