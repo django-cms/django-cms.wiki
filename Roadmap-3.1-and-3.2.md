@@ -19,7 +19,7 @@
     * how-to guides (example: create a custom menu modifier)
     * topics (example: explanation of the menu system's concepts, internals and endpoints)
     * technical reference (example: the menu system templatetags and APIs)
-* [ ] implement treebeard in place of Django MPTT
+* [x] implement treebeard in place of Django MPTT; implemented in #3458
 * [ ] identify API issues/implement improvements
 * [ ] implement frontend tests
 * [ ] discuss better placeholder editing experience
