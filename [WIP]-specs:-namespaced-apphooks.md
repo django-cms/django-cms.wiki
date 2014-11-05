@@ -4,15 +4,21 @@ Implementing an Application that handles this in a clean and complete way is ver
 
 ## Example Usecase: blog/news app
 
-Blog and News is very similar, but still has certain differences. So this is the ideal example of an application that can benefit a lot from multiple (configurable) namespaces.
+Blog and News are very similar, but still have some distinct differences. So this is the ideal example of an application that can benefit a lot from multiple (configurable) namespaces.
 
 This Newsblog app would come with an apphook that contains the main views (lists by date and author, detail view, navigation, ...) and some cms plugins (latests posts, post teaser, ...).
 
 Each instance of the Newsblog (instance==Apphook with a unique namespace) would have some configuration:
 
  * show authors (bool): whether authors should be displayed in the frontend (and backend) *// useful for "news"-mode rather than "blog"*
- * category set (implies a re-usable app that provides categories sets) *// not all instances of the Newsblog use the same categories* 
+ * category set (implies a re-usable app that provides categories sets) *// not all instances of the Newsblog use the same categories. Other Apps might share the same categories though* 
  * Name
  * ...
+
+The Application has to take special care that:
+
+ * in all list views, selects and navigations only items that belong to the corresponding namespace are displayed (in admin and the frontend)
+   * all templates must use correct ``{% url ... %}`` statements with the "application namespace" (not the instance namespace)
+   * views must take care that the current instance namespace is set correctly (see [this stackoverflow answer](http://stackoverflow.com/questions/2030225/how-to-get-current-app-for-using-with-reverse-in-multi-deployable-reusable-djang/13249060#13249060) on the subject. IMHO this behaviour for views should be in Django itself. And maybe it has since been added.)
 
 
