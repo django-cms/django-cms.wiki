@@ -20,5 +20,17 @@ The Application has to take special care that:
  * in all list views, selects and navigations only items that belong to the corresponding namespace are displayed (in admin and the frontend)
    * all templates must use correct ``{% url ... %}`` statements with the "application namespace" (not the instance namespace)
    * views must take care that the current instance namespace is set correctly (see [this stackoverflow answer](http://stackoverflow.com/questions/2030225/how-to-get-current-app-for-using-with-reverse-in-multi-deployable-reusable-djang/13249060#13249060) on the subject. IMHO this behaviour for views should be in Django itself. And maybe it has since been added.)
+ * plugins like "latest posts" need to be able to select from which namespace the posts should be (and hide the selection if there is only one)
+
+## The solution should:
+
+ * define the storage location for namespace configuration (probably a Model per App)
+ * define a recommended place to put the UI for namespace specific configuration (CMS Toolbar? Somehow integrate in *Advanced Page settings*?)
+
+## Recommended Approach:
+
+Create a Newsblog Application based on aldryn-news and aldryn-blog to find out all the things that need to be covered for a clean solution. Then extract that solution into a re-usable library that makes it simple to implement in other applications.
+
+
 
 
