@@ -30,6 +30,7 @@ This is a draft document, not a final roadmap.
 
 * [ ] Homographs in slugs (#3548, #3547)
 * [ ] History / Undo redo issues (#3949 and linked issues)
+* [ ] Fix inconsistent state when adding a plugins fails (#3491 and linked issues)
  
 # django CMS 3.2
 
