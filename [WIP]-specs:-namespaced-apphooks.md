@@ -10,13 +10,14 @@ This Newsblog app would come with an apphook that contains the main views (lists
 
 Each instance of the Newsblog (instance==Apphook with a unique namespace) would have some configuration. e.g:
 
+ * Name
  * show authors (bool): whether authors should be displayed in the frontend (and backend) *// useful for "news"-mode rather than "blog"*
  * enable tags (bool)
  * enable categories (bool)
  * list ordering (*newest first*|*oldest first*)
  * show *previous*|*next* links (bool)
  * category set (implies a re-usable app that provides categories sets) *// not all instances of the Newsblog use the same categories. Other Apps might share the same categories though* 
- * Name
+ * require lead-in (bool)
  * ...
 
 The Application has to take special care that:
@@ -30,11 +31,8 @@ The Application has to take special care that:
 
  * define the storage location for namespace configuration (probably a Model per App)
  * define a recommended place to put the UI for namespace specific configuration (CMS Toolbar? Somehow integrate in *Advanced Page settings*?)
+ * show good practices how to build querysets/managers that make it easier to work with models filtered by namespace
 
 ## Recommended Approach:
 
 Create a Newsblog Application based on aldryn-news and aldryn-blog to find out all the things that need to be covered for a clean solution. Then extract that solution into a re-usable library that makes it simple to implement in other applications.
-
-
-
-
