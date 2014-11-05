@@ -1,5 +1,7 @@
 [Discussion on the django CMS developers email list](https://groups.google.com/forum/#!topic/django-cms-developers/Cy7f7W9ARiY)
 
+This is a draft document, not a final roadmap.
+
 # django CMS 3.1
 
 ## Key principles and aims
