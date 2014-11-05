@@ -25,6 +25,11 @@ This is a draft document, not a final roadmap.
 * [ ] identify API issues/implement improvements
 * [ ] implement frontend tests
 * [ ] discuss better placeholder editing experience
+
+### Proposed improvements in 3.1
+
+* [ ] Homographs in slugs (#3548, #3547)
+* [ ] History / Undo redo issues (#3949 and linked issues)
  
 # django CMS 3.2
 
