@@ -32,6 +32,7 @@ The Application has to take special care that:
  * define the storage location for namespace configuration (probably a Model per App)
  * define a recommended place to put the UI for namespace specific configuration (CMS Toolbar? Somehow integrate in *Advanced Page settings*?)
  * show good practices how to build querysets/managers that make it easier to work with models filtered by namespace
+ * possibly introduce changes to Django CMS that prevent the same Apphook from being added in multiple places, if it does not explicitly state that it supports this
 
 ## Recommended Approach:
 
