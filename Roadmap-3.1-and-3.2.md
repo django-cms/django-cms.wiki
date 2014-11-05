@@ -40,4 +40,4 @@ This is a draft document, not a final roadmap.
 ## Milestones
 
 * [ ] create a new menu system [Discussion](https://groups.google.com/d/msg/django-cms-developers/4DysrNgkBL4/T21ZDMzDhsMJ)
-* [ ] abandon the old django CMS plugin table naming
+* [ ] abandon the old django CMS plugin table naming; *yakky*: this can be actually dropped in 3.1 as 3.0 already advertises this. We can also add in 3.0 this code https://github.com/stefanfoulis/cmsplugin-filer/blob/develop/cmsplugin_filer_utils/migration.py#L4 to help people rename plugin tables
