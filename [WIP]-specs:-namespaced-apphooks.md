@@ -8,9 +8,13 @@ Blog and News are very similar, but still have some distinct differences. So thi
 
 This Newsblog app would come with an apphook that contains the main views (lists by date and author, detail view, navigation, ...) and some cms plugins (latests posts, post teaser, ...).
 
-Each instance of the Newsblog (instance==Apphook with a unique namespace) would have some configuration:
+Each instance of the Newsblog (instance==Apphook with a unique namespace) would have some configuration. e.g:
 
  * show authors (bool): whether authors should be displayed in the frontend (and backend) *// useful for "news"-mode rather than "blog"*
+ * enable tags (bool)
+ * enable categories (bool)
+ * list ordering (*newest first*|*oldest first*)
+ * show *previous*|*next* links (bool)
  * category set (implies a re-usable app that provides categories sets) *// not all instances of the Newsblog use the same categories. Other Apps might share the same categories though* 
  * Name
  * ...
