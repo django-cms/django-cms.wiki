@@ -1,9 +1,12 @@
 a standard way of publishing item metadata as meta tags in templates for django CMS and its ecosystem
 
 # Why
+
 * many applications have useful metadata to publish
 * often users want better control over what gets published
 * but there's no obvious preferred way to do it, which means many different and even incompatible ways get used
+
+Rather than require every application that uses the same site base template to override the meta tags block so it can publish its pages' meta tags in its own way, it would be much more elegant if the base template contained a block that *could* be overridden if necessary, but doesn't need to be if the other applications' views are compatible with it.
  
 # Notes on metatags
 
