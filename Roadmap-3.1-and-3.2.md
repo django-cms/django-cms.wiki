@@ -15,8 +15,8 @@ This is a draft document, not a final roadmap.
 
 ## Milestones
 
-* [ ] create new user-facing (not developer-facing) documentation - where, how, format, scope?
-* [ ] overhaul developer documentation - four sections and distinct styles:
+* [x] create new user-facing (not developer-facing) documentation - where, how, format, scope?
+* [x] overhaul developer documentation - four sections and distinct styles:
     * introduction/tutorial (example: add and configure a menu in your CMS template)
     * how-to guides (example: create a custom menu modifier)
     * topics (example: explanation of the menu system's concepts, internals and endpoints)
@@ -24,7 +24,7 @@ This is a draft document, not a final roadmap.
 * [x] implement treebeard in place of Django MPTT; implemented in #3458
 * [ ] identify API issues/implement improvements
 * [ ] implement frontend tests
-* [ ] discuss better placeholder editing experience
+* [ ] agree on a better placeholder editing experience solution
 
 ### Proposed improvements in 3.1
 
@@ -42,3 +42,4 @@ This is a draft document, not a final roadmap.
 
 * [ ] create a new menu system [Discussion](https://groups.google.com/d/msg/django-cms-developers/4DysrNgkBL4/T21ZDMzDhsMJ)
 * [ ] abandon the old django CMS plugin table naming
+* [ ] implement better placeholder editing experience
