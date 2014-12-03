@@ -75,7 +75,7 @@ In django CMS we have:
 
 * the 'standard' Page title
 * the menu title (a short version, used by menus etc)
-* a custom title, for <title> elements
+* a custom title, for `<title>` elements
 
 It seems reasonable to expect that other applications that integrate with django CMS will also need to make use of these three different kinds of titles, so similarly we could make them available in a single base template that would work for all those applications:
 
