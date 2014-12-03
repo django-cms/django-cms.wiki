@@ -4,8 +4,8 @@
 
 Agenda
 
-* django CMS roadmap
-* meta tags [[Link Text| Proposal:-meta-tag-standards]]
+* [[django CMS roadmap | Roadmap ]]
+* [[meta tags | Proposal:-meta-tag-standards]]
 * better support for application namespaces
 * AOB
 
