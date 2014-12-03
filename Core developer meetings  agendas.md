@@ -5,6 +5,8 @@
 Agenda
 
 * django CMS roadmap
+* meta tags
+* better support for application namespaces
 * AOB
 
 # Previous meetings
