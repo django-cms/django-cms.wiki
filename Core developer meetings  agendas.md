@@ -1,5 +1,16 @@
 # Next meeting
 
+## Thursday 10th December
+
+Agenda
+
+* [[meta tags | Proposal:-meta-tag-standards]]
+* [[ better support for application namespaces | spec:-namespaced-apphooks ]]
+* AppHooks change without server restart
+* App Ecosystem: generic support for draft/publish and revisions. Recommended multilingual approach.
+* AOB
+
+
 ## Wednesday 3rd December 2014
 
 Agenda
