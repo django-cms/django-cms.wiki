@@ -1,6 +1,6 @@
 # Next meeting
 
-## Thursday 10th December
+## Thursday 11th December
 
 Agenda
 
@@ -8,8 +8,8 @@ Agenda
 * [[ better support for application namespaces | spec:-namespaced-apphooks ]]
 * AppHooks change without server restart
 * App Ecosystem: generic support for draft/publish and revisions. Recommended multilingual approach.
+* Look into plugin level caching or another solution to work with aldryn-segmentation plugin.
 * AOB
-
 
 ## Wednesday 3rd December 2014
 
