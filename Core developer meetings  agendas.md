@@ -1,5 +1,9 @@
 # Next meeting
 
+Wednesday 17th December 11:30 CET
+
+# Previous meetings
+
 ## Thursday 11th December
 
 Agenda
@@ -20,8 +24,6 @@ Present: Angelo, Iacopo, Martin, Stefan, Daniele
 * App Ecosystem: generic support for draft/publish and revisions. Recommended multilingual approach.
   * outcome: Daniele and Tom Berger (Divio) are looking at this, will report back
 * AOB
- 
-# Previous meetings
 
 ## Wednesday 3rd December 2014
 
