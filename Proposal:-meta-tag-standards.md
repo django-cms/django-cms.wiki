@@ -8,6 +8,14 @@ a standard way of publishing item metadata as meta tags in templates for django 
 
 Rather than require every application that uses the same site base template to override the meta tags block so it can publish its pages' meta tags in its own way, it would be much more elegant if the base template contained a block that *could* be overridden if necessary, but doesn't need to be if the other applications' views are compatible with it.
  
+# Existing package to build on
+
+* https://github.com/nephila/django-meta
+* https://github.com/nephila/django-meta-mixin
+* https://github.com/nephila/djangocms-page-meta
+
+
+
 # Notes on metatags
 
 W3C rules for metatags:
