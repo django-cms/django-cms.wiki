@@ -4,6 +4,8 @@
 
 Agenda
 
+Present: Angelo, Iacopo, Martin, Stefan, Daniele
+
 * [[meta tags | Proposal:-meta-tag-standards]]
   * outcome:
     * agreed that we should adopt a best-practice
@@ -14,9 +16,11 @@ Agenda
     * note 1
     * note 2
 * AppHooks change without server restart
+  * outcome: discussion requires involvement of Jonas
 * App Ecosystem: generic support for draft/publish and revisions. Recommended multilingual approach.
+  * outcome: Daniele and Tom Berger (Divio) are looking at this, will report back
 * AOB
-
+  * mentioned 
 ## Wednesday 3rd December 2014
 
 Agenda
