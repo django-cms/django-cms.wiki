@@ -4,9 +4,15 @@
 
 Agenda
 
-* Look into plugin level caching or another solution to work with aldryn-segmentation plugin.
 * [[meta tags | Proposal:-meta-tag-standards]]
+  * outcome:
+    * agreed that we should adopt a best-practice
+    * we'll look at https://github.com/nephila/django-meta-mixin as a solution
+    * an application implementing this will be presented for consideration in due course
 * [[ better support for application namespaces | spec:-namespaced-apphooks ]]
+  * outcome [Stefan and Martin please add a couple of notes below]:
+    * note 1
+    * note 2
 * AppHooks change without server restart
 * App Ecosystem: generic support for draft/publish and revisions. Recommended multilingual approach.
 * AOB
