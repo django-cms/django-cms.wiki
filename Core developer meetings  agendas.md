@@ -12,9 +12,9 @@ Present: Angelo, Iacopo, Martin, Stefan, Daniele
     * we'll look at https://github.com/nephila/django-meta-mixin as a solution
     * an application implementing this will be presented for consideration in due course
 * [[ better support for application namespaces | spec:-namespaced-apphooks ]]
-  * outcome [Stefan and Martin please add a couple of notes below]:
-    * note 1
-    * note 2
+  * outcome:
+    * mkoistinen will have a look at the existing (broken?) feature of managing apphooks and look at clarifying our use of language around the topic to avoid confusion;
+    * yakky will be working on a proof-of-concept, instantiatable app for apphooking where each instance will have a different configuration, possibly using code/techniques and/or lessons-learned from https://github.com/ella/django-appdata.
 * AppHooks change without server restart
   * outcome: discussion requires involvement of Jonas
 * App Ecosystem: generic support for draft/publish and revisions. Recommended multilingual approach.
