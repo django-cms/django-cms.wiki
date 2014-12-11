@@ -20,7 +20,9 @@ Present: Angelo, Iacopo, Martin, Stefan, Daniele
 * App Ecosystem: generic support for draft/publish and revisions. Recommended multilingual approach.
   * outcome: Daniele and Tom Berger (Divio) are looking at this, will report back
 * AOB
-  * mentioned 
+ 
+# Previous meetings
+
 ## Wednesday 3rd December 2014
 
 Agenda
@@ -33,8 +35,6 @@ Agenda
 * placeholder admin [[ email thread | https://groups.google.com/d/topic/django-cms/gIqfSi0Z_CI/discussion ]] and Angelo's solution
 * code standards: spaces vs tabs in HTML/JS; squash incorrect commits 
 * AOB
-
-# Previous meetings
 
 ## Wednesday 5th November 2014
 
