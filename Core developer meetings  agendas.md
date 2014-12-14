@@ -2,6 +2,9 @@
 
 Wednesday 17th December 11:30 CET
 
+* apphooks fallback (see #3631): From a first POC patch it should be doable without much work
+  * discuss whether include in 3.0: it looks more a bugfixing than a feature
+
 # Previous meetings
 
 ## Thursday 11th December
