@@ -1,15 +1,18 @@
 # Next meeting
 
-* issue assignment to non-core users of the django-cms github repo: seems github recommends splitting it up into 2 repos to achieve that :-( https://help.github.com/articles/issues-only-access-permissions/
+## January 2015
 
 # Previous meetings
 
 ## Wednesday 17th December 11:30 CET
 
+Present: Angelo, Martin, Stefan, Daniele
+
 * apphooks fallback (see #3631): From a first POC patch it should be doable without much work
   * discuss whether include in 3.0: it looks more a bugfixing than a feature
+  * outcome: postponed
 * test suite issue https://github.com/divio/django-cms/issues/3675 and  https://groups.google.com/forum/#!topic/django-cms-developers/7qzZ0PxwqoE
-
+  * outcome: Martin and Daniele to continue investigating; Daniele to produce clearer documents
 
 ## Thursday 11th December
 
