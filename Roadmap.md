@@ -39,7 +39,10 @@ This is a draft document, not a final roadmap.
 * [ ] toolbar UX refactoring https://github.com/yakky/django-cms/tree/future/toolbar_refactoring
 * [ ] render_uncached_placeholder templatetag
 * [ ] copy-site command
- 
+* [ ] Plugin ordering when publishing / copying plugins https://github.com/divio/django-cms/issues/3637
+* [ ] Page redirection issues when switching live/draft - logged in / logged out https://github.com/divio/django-cms/issues/3772 
+* [ ] Reversion issues https://github.com/divio/django-cms/issues/3494
+
 # django CMS 3.2
 
 ## Key principles and aims
