@@ -25,12 +25,20 @@ This is a draft document, not a final roadmap.
 * [ ] identify API issues/implement improvements
 * [ ] implement frontend tests
 * [ ] agree on a better placeholder editing experience solution
+* ecosystem applications
+    * [ ] https://github.com/aldryn/aldryn-apphooks-config
+    * [ ] https://github.com/aldryn/aldryn-blueprint
 
 ### Proposed improvements in 3.1
 
 * [ ] Homographs in slugs (#3548, #3547)
 * [ ] History / Undo redo issues (#3949 and linked issues)
 * [ ] Fix inconsistent state when adding a plugins fails (#3491 and linked issues)
+* [ ] sane-add plugin https://github.com/divio/django-cms/pull/3804
+* [ ] limited reversion refactoring https://github.com/yakky/django-cms/tree/future/reversion_30 and https://github.com/yakky/django-cms/tree/future/reversion_31
+* [ ] toolbar UX refactoring https://github.com/yakky/django-cms/tree/future/toolbar_refactoring
+* [ ] render_uncached_placeholder templatetag
+* [ ] copy-site command
  
 # django CMS 3.2
 
