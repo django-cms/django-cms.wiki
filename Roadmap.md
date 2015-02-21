@@ -26,8 +26,8 @@ This is a draft document, not a final roadmap.
 * [ ] implement frontend tests
 * [ ] agree on a better placeholder editing experience solution
 * ecosystem applications
-    * [ ] https://github.com/aldryn/aldryn-apphooks-config
-    * [ ] https://github.com/aldryn/aldryn-blueprint
+    * [x] https://github.com/aldryn/aldryn-apphooks-config
+    * [x] https://github.com/aldryn/aldryn-blueprint
 
 ### Proposed improvements in 3.1
 
@@ -35,11 +35,11 @@ This is a draft document, not a final roadmap.
 * [ ] History / Undo redo issues (#3949 and linked issues)
 * [ ] Fix inconsistent state when adding a plugins fails (#3491 and linked issues)
 * [ ] sane-add plugin https://github.com/divio/django-cms/pull/3804
-* [ ] limited reversion refactoring https://github.com/yakky/django-cms/tree/future/reversion_30 and https://github.com/yakky/django-cms/tree/future/reversion_31
-* [ ] toolbar UX refactoring https://github.com/yakky/django-cms/tree/future/toolbar_refactoring
-* [ ] render_uncached_placeholder templatetag
+* [x] limited reversion refactoring https://github.com/yakky/django-cms/tree/future/reversion_30 and https://github.com/yakky/django-cms/tree/future/reversion_31
+* [x] toolbar UX refactoring https://github.com/yakky/django-cms/tree/future/toolbar_refactoring
+* [x] render_uncached_placeholder templatetag
 * [ ] copy-site command
-* [ ] Plugin ordering when publishing / copying plugins https://github.com/divio/django-cms/issues/3637
+* [x] Plugin ordering when publishing / copying plugins https://github.com/divio/django-cms/issues/3637
 * [ ] Page redirection issues when switching live/draft - logged in / logged out https://github.com/divio/django-cms/issues/3772 
 * [ ] Reversion issues https://github.com/divio/django-cms/issues/3494
 
