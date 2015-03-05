@@ -4,7 +4,7 @@
 
 ### Agenda
 
-* new release schedule for django CMS
+* explanation of new release schedule for django CMS
 * clarification of role of technical board/core team
 * AOB
 
