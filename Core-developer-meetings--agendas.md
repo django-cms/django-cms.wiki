@@ -6,10 +6,17 @@
 
 * new release schedule for django CMS
 * clarification of role of technical board/core team
+* AOB
 
 # Previous meetings
 
-## Wednesday 14th February 2015
+## Wednesday 4th March 2015
+
+## Wednesday 25th February 2015
+
+## Wednesday 18th February 2015
+
+## Wednesday 11th February 2015
 
 Present: Martin Koistinen, Daniele Procida, Jonas Obrist, Stefan Foulis, Iacopo Spalletti, Tom Berger
 
