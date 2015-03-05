@@ -1,8 +1,47 @@
 # Next meeting
 
-## January 2015
+## Thursday 11th March 2015
+
+### Agenda
+
+* new release schedule for django CMS
+* clarification of role of technical board/core team
 
 # Previous meetings
+
+## Wednesday 14th February 2015
+
+Present: Martin Koistinen, Daniele Procida, Jonas Obrist, Stefan Foulis, Iacopo Spalletti, Tom Berger
+
+Apologies: Paulo Alvarado
+
+Discussions:
+
+* Documentation - some outstanding docs required; Daniele to pick up from GitHub.
+
+* 3.0.10 release and blockers - Jonas to investigate issue https://github.com/divio/django-cms/issues/3630
+
+* Encouraging users to explore new/undocumented JS capabilities - Martin will discuss with users in the community, with appropriate caveats.
+
+* Discussed release checklist: http://checklists.ojii.ch/template/ojii/django-cms-release/
+
+## Thursday 29th January 2015
+
+Present: Angelo Dini, Martin Koistinen, Stefan Foulis, Christian Bertschy, Daniele Procida, Tom Berger
+
+Apologies: Iacopo Spalletti
+
+Discussions:
+
+Proposal to invite Paulo Alvarado to join the board: accepted
+
+Agreed to hold our next meeting at 15.00 CET (date to be decided) to make attendance feasible for both Paulo and Jonas
+
+Agreed to be part of events at DjangoCon Europe 2015:
+* introductory tutorial on open day 31st May (Kim?)
+* CMS panel discussion (previously discussed with Iacopo)
+* django CMS advanced tutorial/clinic 4th June
+* django CMS sprint 4th/5th June
 
 ## Wednesday 17th December 11:30 CET
 
