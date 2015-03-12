@@ -4,8 +4,10 @@
 
 ### Agenda
 
-* explanation of new release schedule for django CMS
+* explanation of new timed release schedule for django CMS
+* release of 3.1
 * clarification of role of technical board/core team
+* django CMS at DjangoCon
 * AOB
 
 # Previous meetings
