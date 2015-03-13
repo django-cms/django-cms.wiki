@@ -53,6 +53,22 @@ status : merged
 backward incompatibility issues: None
 
 
+#### render_uncached_placeholder templatetag
+
+status : merged
+
+backward incompatibility issues: None
+
+
+#### copy-site command
+
+Copies page from one site to another defined in the same project
+
+status : feature complete. Needs tests/docs
+
+backward incompatibility issues: None
+
+
 ### Simplify loading of view restrictions in the menu [#1558]
 
 Community proposed: simplified and quicker loading of view restrictions.
