@@ -8,13 +8,8 @@
 ### Discussed
 
 * 3.1 release documentation (Daniele)
-  * https://github.com/divio/django-cms/pull/3985
-  * https://github.com/divio/django-cms/issues/3178
-  * https://github.com/divio/django-cms/issues/3519
-  * http://django-cms.readthedocs.org/en/support-3.0.x/how_to/placeholders.html
   * https://github.com/divio/django-cms/issues/3152
   * https://github.com/divio/django-cms/issues/3335
-  * https://github.com/divio/django-cms/issues/3784
 * frontend test server to assist developers (Paulo)
 ## Thursday 11th March 2015
 
