@@ -1,5 +1,15 @@
 # Next meeting
 
+## Wednesday, 29th April, 2015
+
+### Proposed agenda topics:
+
+* 3.0.13 / 3.1.0 - \o/
+* 3.0.x - Support branch
+* 3.1.x - Main branch
+* 3.2 - The future
+  * Performance for Content Managers
+    * Benchmarking
 
 # Previous meetings
 
