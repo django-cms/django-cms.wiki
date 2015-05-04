@@ -1,6 +1,6 @@
 # Next meeting
 
-## Wednesday, 6th May, 2015
+## Wednesday, 7th May, 2015
 
 ### Proposed agenda topics:
 
