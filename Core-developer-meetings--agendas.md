@@ -10,7 +10,7 @@
 * 3.2 - The future
   * Performance for Content Managers
     * Benchmarking
-    * Simple creation flow (inspired by Intranet)
+    * Simple creation flow (inspired by Intranet + integration of page types in flow)
   * Integration and optimisation of blueprint
 
 
