@@ -10,6 +10,9 @@
 * 3.2 - The future
   * Performance for Content Managers
     * Benchmarking
+    * Simple creation flow (inspired by Intranet)
+  * Integration and optimisation of blueprint
+
 
 # Previous meetings
 
