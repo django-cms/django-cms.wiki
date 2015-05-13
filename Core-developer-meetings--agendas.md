@@ -12,6 +12,7 @@
     * Benchmarking
     * Simple creation flow (inspired by Intranet + integration of page types in flow)
   * Integration and optimisation of blueprint
+  * Rationalized template tags
 
 
 # Previous meetings
