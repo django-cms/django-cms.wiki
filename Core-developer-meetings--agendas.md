@@ -1,5 +1,13 @@
 # Next meeting
 
+## TBD
+
+### Proposed agenda topics:
+
+* button-style plugin in text plugin: https://github.com/divio/djangocms-text-ckeditor/pull/197
+
+# Previous meetings
+
 ## Wednesday, 13th May, 2015
 
 ### Proposed agenda topics:
@@ -13,9 +21,6 @@
     * Simple creation flow (inspired by Intranet + integration of page types in flow)
   * Integration and optimisation of blueprint
   * Rationalized template tags
-
-
-# Previous meetings
 
 ## Tuesday 7th April 2015
 
