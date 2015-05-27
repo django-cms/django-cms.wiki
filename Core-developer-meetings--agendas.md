@@ -9,7 +9,7 @@
 # Previous meetings
 
 ## Wednesday, 27th of May, 2015
-Present: Angelo Dini, Christian Bertschy, Daniele Procida, Dmytri Shpakovskyi (guest), Iacopo Spalletti, Martin Koistinen, Stefan Foulis
+Present: Angelo Dini, Christian Bertschy, Daniele Procida, Dmytro Shpakovskyi (guest), Iacopo Spalletti, Martin Koistinen, Stefan Foulis
 
 Apologies: Benjamin Wohlwend, Jonas Obrist, Patrick Lauber, Paulo Alvarado
 
