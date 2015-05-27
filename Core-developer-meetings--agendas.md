@@ -8,6 +8,25 @@
 
 # Previous meetings
 
+## Wednesday, 27th of May, 2015
+Present: Angelo Dini, Christian Bertschy, Daniele Procida, Dmytri Shpakovskyi (guest), Iacopo Spalletti, Martin Koistinen, Stefan Foulis
+Apologies: Benjamin Wohlwend, Jonas Obrist, Patrick Lauber, Paulo Alvarado
+
+* Progress reporting of a workflow performance testing brenchmarking tool
+* Discussion about suitability of the above-mentioned benchmarking tool for other types of testing
+* Discussion around clarifying our versioning strategy with respect to some of the performance-related changes in the pipeline. Summary:
+  * Non-UX-changing, non-breaking changes can go in the next point release as they are ready. (I.e., 3.x).
+    * Minification/compression of **existing** assets (no-brainer);
+    * Replacing jQuery with Zepto (possibly, we should open this up to community discussion);
+    * Non-workflow changing changes like using JSON-based partial updates rather than whole-page reloads (possibly, if we can keep the workflow differences to an absolute minimum);
+    * "Sane plugins" (this will have a relatively tiny impact on UX, but is mostly a bug-fix!);
+  * Changes which "significantly" alter our UX/workflow are likely to go in a major release (I.e., x.0).
+    * Decoupling of the Structure mode rendering from the Preview mode rendering (this will very likely have a significant impact on workflows, thus, major release);
+* Discussion about planning in gradual improvements to the UI through point-releases (E.g., 3.x) so as to steadily improve the **look** of the CMS. Significant changes to the UX still to be reserved for major releases.
+* Discussion about anyone making commits should be diligent about ensuring that PRs are only added to appropriately versioned releases in accordance with the above.
+* Discussion about how staying true to the above will help make the evolution of the CMS clearer to the wider community and the end-result should be that we advance the CMS faster (both in terms of quality/features and version numbers)
+
+
 ## Wednesday, 13th May, 2015
 
 ### Proposed agenda topics:
