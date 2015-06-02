@@ -8,6 +8,12 @@ These are issues for which the solution is known and that does not require exten
 
 ### Others
 
+#### Intermediate issues
+
+This issues will require some effort, but does not require extensive knowledge of the django CMS codebase
+
+https://github.com/divio/django-cms/issues/4140
+
 #### Needs further validation 
 
 These issues needs to be validated and reproduced
