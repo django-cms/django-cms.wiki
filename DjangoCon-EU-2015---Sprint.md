@@ -14,6 +14,8 @@ This issues will require some effort, but does not require extensive knowledge o
 
 https://github.com/divio/django-cms/issues/4140
 
+https://github.com/divio/django-cms/issues/4141
+
 #### Needs further validation 
 
 These issues needs to be validated and reproduced
