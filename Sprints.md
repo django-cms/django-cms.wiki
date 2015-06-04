@@ -1,1 +1,0 @@
-* DjangoCon 2012
