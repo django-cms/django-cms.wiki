@@ -17,3 +17,5 @@ Getting Help
 ------------
 
 Please head over to our IRC channel, #django-cms, on irc.freenode.net or write to our [mailing list](https://groups.google.com/forum/#!forum/django-cms).
+
+Check the *Shortcuts* on the sidebar to discover additional help resources.
