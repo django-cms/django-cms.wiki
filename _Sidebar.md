@@ -1,1 +1,1 @@
-Sprints
+[Documentation](http://docs.django-cms.org/en/)
