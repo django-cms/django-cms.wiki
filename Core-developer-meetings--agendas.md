@@ -5,6 +5,8 @@
 ### Proposed agenda topics:
 
 * button-style plugin in text plugin: https://github.com/divio/djangocms-text-ckeditor/pull/197
+* Proposal to adopt 'cms_menus.py' from 'menu.py' and 'cms_apps.py' from 'cms_app.py' to match pattern of 'cms_plugins.py'
+
 
 # Previous meetings
 
