@@ -7,6 +7,7 @@
 * Creation of new 3.2 branch, what does this mean for 3.0.x?
 * Proposal to adopt 'cms_menus.py' from 'menu.py' and 'cms_apps.py' from 'cms_app.py' to match pattern of 'cms_plugins.py' and 'cms_appconfig.py', et al.
 * button-style plugin in text plugin: https://github.com/divio/djangocms-text-ckeditor/pull/197
+* should applications in the ecosystem that use Apphooks be encouraged to provide a default config?
 
 
 # Previous meetings
