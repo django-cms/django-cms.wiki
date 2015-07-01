@@ -2,6 +2,10 @@
 
 ## Thursday, 2nd of July, 2015
 
+Present: 
+
+Apologies: 
+
 ### Agenda topics:
 
 * Creation of new 3.2 branch, what does this mean for 3.0.x?
