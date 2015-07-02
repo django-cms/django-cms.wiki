@@ -2,9 +2,20 @@
 
 ## Thursday, 2nd of July, 2015
 
-Present: 
+Present: Angelo, Christian, Iacopo, Martin, Daniele, Paulo
 
 Apologies: 
+
+### Discussed
+* Should we continue support (updates etc) of django CMS 3.0 now that we are working on 3.2?
+  * Iacopo: no strong opinions
+  * Paulo: should keep it for now
+  * Angelo: Aldryn still uses 3.0, so let's keep support
+  * Christian: let's maintain 'soft' support for 3.0.x - support it in practice if not officially
+  * **conclusion**: continue to support 3.0.x until the release of 3.2; thereafter updates will be considered on a case-by-case basis, with security updates a priority
+
+* Should we continue support for Django 1.6?
+  * **conclusion**: django CMS 3.2 will be the last version that supports Django 1.6 
 
 ### Agenda topics:
 
