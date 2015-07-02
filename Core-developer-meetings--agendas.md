@@ -32,6 +32,11 @@ Apologies:
   * **conclusion** key applications under the authority of django CMS core developers *should* follow this rule, and the practice should be documented
   * @Martin please add note for conclusion on reload
 
+* Pages / Plugin export status update
+  * Iacopo: report on the progress of the Blueprint system
+  * Martin: Blueprints is key for 3.2
+  * Christian: must be fully ready before public release
+
 ### Agenda topics:
 
 * Creation of new 3.2 branch, what does this mean for 3.0.x?
