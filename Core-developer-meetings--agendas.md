@@ -17,6 +17,18 @@ Apologies:
 * Should we continue support for Django 1.6?
   * **conclusion**: django CMS 3.2 will be the last version that supports Django 1.6 
 
+* What to do about inconsistent file naming: 'menu.py' vs 'cms_apps.py', 'cms_plugins.py', 'cms_appconfig.py'?
+  * Daniele: but menus is a different application from django CMS (``cms``)
+  * Iacopo, Angelo, Martin: practicality beats purity, let's make things simpler
+  * **conclusion**: let's rename for consistency
+
+* button-style plugin in text plugin
+  * use buttons to insert plugins, rather than the existing drop-down menu
+  * **conclusion**: let's go for it
+
+* should applications in the ecosystem that use Apphooks be encouraged to provide a default config?
+  * 
+
 ### Agenda topics:
 
 * Creation of new 3.2 branch, what does this mean for 3.0.x?
