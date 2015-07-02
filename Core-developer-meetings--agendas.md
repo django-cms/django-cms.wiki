@@ -30,7 +30,8 @@ Apologies:
   * Daniele: asking users (especially new users) to create an ``app_config`` in order to create their first News article etc is an annoying obstacle, so we should encourage authors of applications that use Apphooks to provide default configs
   * Christian: this can't be enforced across the ecosystem
   * **conclusion** key applications under the authority of django CMS core developers *should* follow this rule, and the practice should be documented
-  * @Martin please add note for conclusion on reload
+
+* We've decided that aldryn-apphook-reload has proven to be stable enough to be added to the CMS core. In the short-term, djangocms-installer will add an option to install it during normal CMS installation, medium term, this option will become default and longer term (v3.2), aldryn-apphook-reload will become part of CMS core.
 
 * Pages / Plugin export status update
   * Iacopo: report on the progress of the Blueprint system
