@@ -18,3 +18,5 @@ This is a draft document, not a final roadmap.
 * [ ] implement better placeholder editing experience
 * [ ] move to libsass for internal css compilation [Pull Request](https://github.com/FinalAngel/django-cms/pull/6)
 * [ ] improve javascript integration / handling
+* [ ] move blueprints into core
+* [ ] move apphook-reload into core
