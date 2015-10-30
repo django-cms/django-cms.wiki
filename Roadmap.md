@@ -1,22 +1,32 @@
-[Discussion on the django CMS developers email list](https://groups.google.com/forum/#!topic/django-cms-developers/Cy7f7W9ARiY)
+[Discussion on the django CMS developers email list](https://groups.google.com/forum/#!forum/django-cms-developers)
 
 This is a draft document, not a final roadmap.
 
-# django CMS 3.2
+# django CMS 3.3
 
 ## Key principles and aims
 
-* Move on from the platform defined by 3.1 with more ambitious development
-* UI/UX Improvements
-* Integrating Frontend Tests
+* This release will focus on developers
+* Dropping django 1.6
+* Refactoring menus/pagetree
+* Decoupling Structure Board
 
 ## Milestones
 
-* [ ] create a new menu system [Discussion](https://groups.google.com/d/msg/django-cms-developers/4DysrNgkBL4/T21ZDMzDhsMJ)
-* [ ] abandon the old django CMS plugin table naming
-* [ ] overhaul the menu tree within the admin
-* [ ] implement better placeholder editing experience
-* [ ] move to libsass for internal css compilation [Pull Request](https://github.com/FinalAngel/django-cms/pull/6)
-* [ ] improve javascript integration / handling
-* [ ] move blueprints into core
-* [ ] move apphook-reload into core
+* [ ] Dropping django 1.6 alongside code cleanup #4581 #4580
+* [ ] Refactoring the pagetree (new UI/UX) #4597
+* [ ] Refactoring the menu system #4597 [Discussion](https://groups.google.com/forum/#!topic/django-cms-developers/4DysrNgkBL4)
+* [ ] Decoupling the structure board from content mode #4634
+
+
+# django CMS 3.4
+
+## Key principles and aims
+
+* This release will focus on content editors
+
+## Milestones
+
+* [ ] Improve plugin creation mechanism (Zen-Creation)
+* [ ] Improve content editing experience as editor
+* [ ] Simplify the permission system #4598 [Discussion](https://groups.google.com/forum/#!topic/django-cms-developers/HpgA1rli3pI)
