@@ -13,10 +13,10 @@ This is a draft document, not a final roadmap.
 
 ## Milestones
 
-* [ ] Dropping django 1.6 and Python 2.6 alongside code cleanup #4581 #4580
-* [ ] Refactoring the pagetree (new UI/UX) #4597
-* [ ] Refactoring the menu system #4597 [Discussion](https://groups.google.com/forum/#!topic/django-cms-developers/4DysrNgkBL4)
-* [ ] Decoupling the structure board from content mode #4634
+* [ ] Dropping django 1.6 and Python 2.6 alongside code cleanup
+* [ ] Refactoring the pagetree (new UI/UX)
+* [ ] Refactoring the menu system [Discussion](https://groups.google.com/forum/#!topic/django-cms-developers/4DysrNgkBL4)
+* [ ] Decoupling the structure board from content mode
 
 
 # django CMS 3.4
