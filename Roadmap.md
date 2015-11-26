@@ -27,9 +27,9 @@ This is a draft document, not a final roadmap.
 
 ## Milestones
 
-* [ ] Improve plugin creation mechanism (Zen-Creation)
-* [ ] Improve content editing experience as editor
 * [ ] Simplify the permission system #4598 [Discussion](https://groups.google.com/forum/#!topic/django-cms-developers/HpgA1rli3pI)
 * [ ] Refactoring the pagetree (new UI/UX)
 * [ ] Refactoring the menu system [Discussion](https://groups.google.com/forum/#!topic/django-cms-developers/4DysrNgkBL4)
 * [ ] Decoupling the structure board from content mode
+* [ ] Improve plugin creation mechanism (Zen-Creation)
+* [ ] Improve content editing experience as editor
