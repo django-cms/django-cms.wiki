@@ -1,3 +1,5 @@
+NOTICE: This page may change as it is still under [refinement and review](https://github.com/divio/django-cms-technical-bulletins/pull/1).
+
 # django CMS Branch Policy
 
 As we get more organized and we have more people working on features/fixes for the CMS with different time-horizons and therefore are targeted to different releases, we should be more careful with how we start our pull requests, how we integrate them and ultimately release them.
