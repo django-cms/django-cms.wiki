@@ -16,5 +16,5 @@ This is a draft document, not a final roadmap.
 
 ## Key principles and aims
 
-* This release will the first django CMS Long Term Support (LTS)
+* This release will be the first django CMS Long Term Support (LTS)
 * Full focus on testing infrastructure
