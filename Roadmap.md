@@ -18,3 +18,10 @@ This is a draft document, not a final roadmap.
 
 * This release will be the first django CMS Long Term Support (LTS)
 * Full focus on testing infrastructure
+
+
+# django CMS 3.5
+
+## Key principles and aims
+
+* This release will focus on content editors
