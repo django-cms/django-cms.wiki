@@ -8,7 +8,7 @@ This is a draft document, not a final roadmap.
 
 * This release will focus on developers
 * Dropping django 1.6 & 1.7
-* Adding django 1.9 support
+* Adding django 1.9 support (already in 3.2.2)
 * Refactoring menus/pagetree
 
 
