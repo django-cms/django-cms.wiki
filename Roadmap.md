@@ -2,17 +2,8 @@
 
 This is a draft document, not a final roadmap.
 
-# django CMS 3.3
 
-## Key principles and aims
-
-* This release will focus on developers
-* Dropping django 1.6 & 1.7
-* Adding django 1.9 support (already in 3.2.2)
-* Refactoring menus/pagetree
-
-
-# django CMS 3.4
+# django CMS 3.4 (LTS)
 
 ## Key principles and aims
 
